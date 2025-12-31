@@ -36,3 +36,14 @@
     transform: rotate(360deg);
   }
 }
+
+
+.ant-collapse-header {
+  background-color: #e6f4ff;
+  font-weight: 600;
+}
+
+.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab-active {
+  background: #d9ecf5;
+  color: #fff;
+}

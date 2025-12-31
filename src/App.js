@@ -1,23 +1,15 @@
 import logo from './logo.svg';
 import './App.css';
+import RTable from './Components/RTable';
+import Table2 from './Components/Table2';
+import FleetGrid from './Components/FleetGrid';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div >
+    {/* <RTable /> */}
+    {/* <FleetGrid /> */}
+    <Table2 />
     </div>
   );
 }
